@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Navigator Object</title>
+        <script type="text/javascript">
+            function showProperties() {
+                alert("The name of the borwser is: " + navigator.appName + "\n"+
+                "The version of the browser is: " + navigator.appVersion + "\n"+
+                "online: " + navigator.online + "\n"+
+                "The cookies enabled: " + navigator.cookieEnabled + "\n" + 
+                "Th platform of the client is: " + navigator.platform);
+            }
+        </script>
+    </head>
+    <body>
+        <form id="myForm">
+        <input type="button" value="Click Me" onclick="showProperties()">
+        </form>
+    </body>
+</html>

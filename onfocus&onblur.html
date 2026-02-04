@@ -1,0 +1,35 @@
+<!--Textbox and Password validation using onfocus and onblur-->
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Focus and Blur Event</title>
+        <script type="text/javascript">
+            function checkUserName() {
+                var username = document.getElementById("nameText").value;
+                var message = '';
+                if (username.length < 8) {
+                    message = "User name cannot be less than 8 characters";
+                }
+                document.getElementById("usernameMessage").innerText = message;
+            }
+
+            function displayPwdRules() {
+                var password = document.getElementById("pwdText").value;
+                var message = '';
+                if (password.length < 6) {
+                    message = "Password must be minimum 6 characters";
+                
+                documet.getElementById("passwordMessage").innerText = message;
+                }
+            }
+        </script>
+    </head>
+    <body>
+        <form>
+            <input type="text" id="nameText" onblur="checkUserName()"/>
+            <span id="usernameMessage" style="color:red;"></span><br/><br/>
+            <input type="password" id="pwdText" onfocus="displayPwdRules()"/>
+            <span id="passwordMessage" style="color:blue;"></span>
+        </form>
+    </body>
+</html>

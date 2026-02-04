@@ -1,0 +1,26 @@
+<!--Program 2: Let us create three radio buttons. When we click on any radio button, it should display the message 
+using alert()-->
+<!DOCTYPE html>
+<html>
+    <head>
+    <title>Click Event</title>
+    <script type="text/javascript">
+        function displayPrice(travelMode) {
+            if (travelMode == 1)
+                alert("The Train Fare = 500.00");
+            else if (travelMode == 2)
+                alert("The Bus Fare = 750.00");
+            else    
+                alert("The Flight Fare = 2500.00");
+        }
+    </script>
+    </head>
+    <body>
+        <form>
+            <p><b>Select Mode of Travel from Banglore to Hyderabad:</b></p>
+            <input type="radio" name="travel" onclick="displayPrice(1)"/>Train
+            <input type="radio" name="travel" onclick="displayPrice(2)"/>Bus
+            <input type="radio" name="travel" onclick="displayPrice(3)"/>Flight
+        </form>
+    </body>
+</html>

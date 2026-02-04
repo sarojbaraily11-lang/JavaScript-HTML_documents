@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Onselect Event Example</title>
+        <script type="text/javascript">
+            function showSelectMessage() {
+                alert("Please Enter only integers");
+            }
+        </script>
+    </head>
+    <body>
+        <form>
+            <label for="age">Age:</label>
+            <input type="text" id="age" value="Select Age" onselect="showSelectMessage()">
+        </form>
+    </body>
+</html>

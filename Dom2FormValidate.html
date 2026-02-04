@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>DOM 2 Event Model</title>
+        <script type="text/javascript">
+            function validate() {
+                var username = document.getElementById("nameText").value;
+                var passsword = document.getElementById("pwdText").value;
+
+                if(username.length<8) {
+                    alert("Username must be 8 characters or more");
+                    return false;
+                }
+                if(passsword.length<6) {
+                    alert("Password must be 6 characters or more.");
+                    return false;
+                }
+
+            }
+            function registerEvents() {
+                var myForm = document.getElementById("myForm");
+                myForm.addEventListener("submit",validate,false);
+            }
+        </script>
+    </head>
+    <body onload="registerEvents()">
+        <form id="myForm">
+            <label>Enter Username:</label>
+            <input type="text" id="nameText"><br><br>
+            <label>Enter Password:</label>
+            <input type="password" id="pwdText"><br><br>
+            <input type="submit" id="submitBtn">
+        </form>
+    </body>
+</html>

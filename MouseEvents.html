@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Mouseover and Mouseout Example</title>
+    </head>
+    <body>
+        <img id="impage" src="boy.jpg"
+        onmouseover="changeImage()"
+        onmouseout="reverImage()">
+
+        <script>
+            function changeImage() {
+                document.getElementById('image').src = 'girl.jpg';
+            }
+            function revertImage() {
+                document.getElementById('image').src = 'boy.jpg';
+            }
+        </script>
+    </body>
+</html>

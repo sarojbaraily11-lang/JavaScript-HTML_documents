@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Onload and Onunload Example</title>
+        <script>
+            function pageLoaded() {
+                // Initialization of any resources here
+                alert("Page has loaded");
+            }
+
+            function pageUnloaded() {
+                // cleanup any resources here
+            }
+        </script>
+    </head>
+    <body>
+        <body onload="pageLoaded()" onunload="pageUnloaded">
+            <h1>Welcome to the Page</h1>
+        </body>
+    </body>
+</html>

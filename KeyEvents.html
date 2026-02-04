@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Keyboard Event Example</title>
+    </head>
+    <body>
+        <input type="text" id="inputField" placeholder="Type something...">
+
+        <script>
+            const inputField = document.getElementById("inputField");
+
+            inputField.onkeydown = () => console.log('Key Down');
+            inputField.onkeypress = () => console.log('Key Press');
+            inputField.onkeyup = () => console.log('Key Up');
+        </script>
+    </body>
+</html>

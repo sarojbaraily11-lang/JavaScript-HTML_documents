@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Access Elements by Index</title>
+    </head>
+    <body>
+        <h1>Document Structure</h1>
+        <p id="paragraph1">This is the first paragraph</p>
+        <p id="paragraph2">And this is the second paragraph.</p>
+
+        <script>
+            // Accessing elements using numerical indexes
+            var heading = document.getElementsByTagName("h1")[0];
+            var firstParagraph = document.getElementsByTagName("p")[0];
+            var secondParagraph = document.getElementsByTagName("p")[1];
+
+            // Log the inner HTML content to the console
+            console.log("Heading:", heading.innerHTML);
+            console.log("First Paragraph:", firstParagraph.innerHTML);
+            console.log("Second Paragraph:", secondParagraph.innerHTML);
+        </script>
+    </body>
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>DOM Tree Traversal</title>
+        <script type="text/javascript">
+            // Function to create and append a new paragraph
+            function createNewNode() {
+                var bodynode = document.getElementById("myBody");
+                var pnew = document.createElement("p");
+                var txt = document.createTextNode("This is the third paragraph.");
+                pnew.appendChild(txt);
+                bodynode.appendChild(pnew);
+            }
+        </script>
+    </head>
+    <body id="myBody">
+        <p>This is the first paragraph</p>
+        <p>This is the second paragraph</p>
+        <!--Button to create a new paragraph-->
+        <button onclick="createNewNode()">Create New Para</button>
+    </body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>DOM Tree Traversal</title>
+        <script type="text/javascript">
+            window.onload = function() {
+                alert(document.lastChild.nodeName); // "HTML"
+                alert(document.lastChild.firstchild); // [object HTMLHeadElement]
+                alert(document.lastChild.lastchild); // [object HTMLBodyElement]
+                
+                var headnode = document.lastChild.firstChild;
+                alert(headnode.firstElementChild); // [object HTMLTitleElement]
+                alert(headnode.lastElementChild); // [object HTMLScriptElement]
+
+                var bodynode = document.getElementById("myBody");
+                alert(bodynode.firstElementChild.nodeName); //"HI"
+                alert(bodynode.firstElementChld.nextSibling.nodeName); //"#text"
+                alert(bodynode.lastElementChild.nodeName); //"B"
+                alert(bodynode.parentNode.nodeName); //"HTML"
+            }
+        </script>
+    </head>
+    <body id="myBody">
+        <h1>My Heading</h1>
+        <p>My First <em>Paragraph</em></p>
+        <b>This is bold tag</b>
+    </body>
+</html>

@@ -1,0 +1,40 @@
+<!--Let us create one textbox (for email id), password, and submit button. The user enters the values in email id and 
+passsword fields. Once the form is submitted, we should validate the following.
+    1. The email id should be valid
+    2. The password must be at least 8 characters long-->
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Simple Form Validation</title>
+        <script type="text/javascript">
+            function validateForm() {
+                var email = document.getElementById("email").value;
+                var passsword = document.getElementById("password").value;
+
+                // Email validation
+                if(!email.includes('@') || !email.includes('.')) {
+                    alert("Please enter a valid email address.");
+                    return false;
+                }
+
+                // Password length validation
+                if(passsword.length < 8) {
+                    alert("Password must be at least 8 characters long");
+                    return false;
+                }
+
+                return true; // Form is valid
+            }
+        </script>
+    </head>
+    <body>
+        <form onsubmit = "return validateForm()">
+            <label for="email">Email:</label>
+            <input type="email" id="email" ><br><br>
+            <label for="password">Password:</label>
+            <input type="password" id="passsword" ><br><br>
+            <input type="submit" value="Submit">
+        </form>
+    </body>
+</html>

@@ -1,0 +1,26 @@
+<!--Program 1: Let us create one text box and one button. The user is required to enter the age in the textbox. If the 
+age is less than 18, then we should display dialog box saying that "Age cannot be less than 18 years" and clear the 
+text field-->
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Click Event</title>
+        <script type="text/javascript">
+            function checkAge() {
+                var enteredValue = document.getElementById("ageField").value;
+                if (enteredValue < 18) {
+                    window.alert("Not Eligible: Age cannot be less than 18 years");
+                    document.getElementById("ageField").value = "";
+                } else {
+                    window.alert("You are eligible");
+                }
+            }
+        </script>
+    </head>
+    <body>
+        <form>
+            <label>Enter Your Age: </label><input type="text" id="ageField"/>
+            <input type="button" value="Click Here" onclick="checkAge()"/>
+        </form>
+    </body>
+</html>

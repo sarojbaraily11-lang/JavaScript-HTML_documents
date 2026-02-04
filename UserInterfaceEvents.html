@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Focus and Blur Event Example</title>
+        <script>
+            function onFocusEvent() {
+                console.log('field gained focus');
+            }
+            function onBlurEvent() {
+                console.log('field lost focus');
+            }
+        </script>
+    </head>
+    <body>
+        <label for="username">Username</label>
+        <input type="text" onfocus="onFocusEvent()" onblur="onBlurEvent()">
+
+        <laber for="password">Password</laber>
+        <input type="password" onfocus="onFocusEvent()" onblur="onBlurEvent()">
+    </body>
+</html>
